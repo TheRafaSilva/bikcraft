@@ -10,6 +10,12 @@ img {
   display: block;
 }
 
+.container {
+  max-width: 1200px;
+  padding: 1.875rem 1rem;
+  margin: 0 auto;
+}
+
 .font-1-xxl {
   font-size: 4rem;
   font-family: "Poppins";
@@ -21,7 +27,7 @@ img {
   font-family: "Roboto";
 }
 .font-1-xl {
-  font-size: 2rem;
+  font-size: 1.175rem;
   font-family: "Poppins";
 }
 .font-1-l {
