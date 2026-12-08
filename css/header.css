@@ -1,0 +1,40 @@
+.container {
+  max-width: 1000px;
+  padding: 1.875rem 1rem;
+  margin: 0 auto;
+}
+
+.container-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.bg-dark {
+  background-color: var(--color-c12);
+}
+
+.lista-nav {
+  display: flex;
+  gap: 2.5rem;
+  align-items: center;
+}
+
+.lista-nav li a {
+  color: var(--color-w);
+}
+
+@media (max-width: 550px) {
+  .container-header {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+  }
+}
+
+@media (max-width: 320px) {
+  .lista-nav {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
