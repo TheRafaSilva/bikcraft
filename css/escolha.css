@@ -1,0 +1,51 @@
+.container-opcao-escolha {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+@media (max-width: 600px) {
+  .container-opcao-escolha {
+    grid-template-columns: 1fr;
+  }
+
+  .titulo-escolha-a-sua h2 {
+    font-size: 2rem;
+  }
+}
+
+.titulo-escolha-a-sua {
+  max-width: 1000px;
+  padding: 2rem;
+  margin: 0 auto;
+}
+
+.opcao-escolha-item h3 {
+  position: relative;
+  color: var(--color-c12);
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+
+  margin-top: 1rem;
+}
+
+.opcao-escolha-item h3::before {
+  content: "";
+  display: inline-block;
+  width: 10px;
+  height: 8px;
+  background-color: var(--color-p1);
+}
+
+.opcao-escolha-item p {
+  color: var(--color-c8);
+  padding-left: 1.675rem;
+}
+
+.link-bicicleta-home:hover .opcao-escolha-item h3::before {
+  width: 30px;
+  animation: forwards 0.2ms alternate;
+  transition: 0.5s;
+}
