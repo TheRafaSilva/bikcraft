@@ -94,3 +94,15 @@ img {
   --color-p1: #ffbb00;
 }
 /* CORES */
+
+.color-w {
+  color: var(--color-w);
+}
+
+.color-c4 {
+  color: var(--color-c4);
+}
+
+.dot {
+  color: var(--color-p1);
+}
