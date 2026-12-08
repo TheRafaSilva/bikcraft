@@ -1,0 +1,96 @@
+* {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.font-1-xxl {
+  font-size: 4rem;
+  font-family: "Poppins";
+  font-weight: 600;
+}
+.font-2-xl {
+  font-size: 2rem;
+  font-weight: 500;
+  font-family: "Roboto";
+}
+.font-1-xl {
+  font-size: 2rem;
+  font-family: "Poppins";
+}
+.font-1-l {
+  font-size: 1.5rem;
+  font-weight: 500;
+  font-family: "Poppins";
+}
+.font-2-l {
+  font-size: 1.5rem;
+  font-weight: 400;
+  font-family: "Roboto";
+}
+.font-2-l-b {
+  font-size: 1.5rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  font-family: "Roboto";
+}
+
+.font-1-m {
+  font-weight: 500;
+  font-size: 1.125rem;
+  font-family: "Poppins";
+}
+.font-1-m-b {
+  font-weight: 700;
+  font-size: 1.125rem;
+  font-family: "Poppins";
+}
+.font-2-m {
+  font-weight: 500;
+  font-size: 1.125rem;
+  font-family: "Roboto";
+}
+.font-1-s {
+  font-weight: 500;
+  font-size: 1rem;
+  font-family: "Poppins";
+}
+.font-2-xs {
+  font-weight: 40;
+  font-size: 0.875rem;
+  font-family: "Roboto";
+}
+.font-1-xs {
+  font-weight: 400;
+  font-size: 0.875rem;
+  font-family: "Poppins";
+}
+
+:root {
+  --color-c12: #000000;
+
+  --color-c11: #141414;
+  --color-c10: #212121;
+  --color-c9: #272727;
+  --color-c8: #464646;
+  --color-c7: #606060;
+  --color-c6: #7d7d7d;
+  --color-c5: #949494;
+  --color-c4: #aeaeae;
+  --color-c3: #c8c8c8;
+  --color-c2: #e0e0e0;
+  --color-c1: #f7f7f7;
+  --color-w: #ffff;
+  --color-p5: #331f01;
+  --color-p4: #714a03;
+  --color-p3: #a66f00;
+  --color-p2: #e7a50c;
+  --color-p1: #ffbb00;
+}
+/* CORES */
