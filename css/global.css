@@ -112,3 +112,13 @@ img {
 .dot {
   color: var(--color-p1);
 }
+
+.btn-primario {
+  padding: 0.6rem 1.5rem;
+  display: inline-block;
+  border-radius: 4px;
+  text-transform: uppercase;
+  font-family: "Poppins";
+  color: var(--color-p5);
+  background-image: linear-gradient(#ffc800, #f7b108, #f2a60d);
+}

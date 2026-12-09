@@ -1,0 +1,87 @@
+.bg-dark-seguros {
+  background-color: var(--color-c10);
+}
+
+.seguro-titulo {
+  color: var(--color-w);
+}
+
+.header-card-seguro h4 {
+  font-size: 2.5rem;
+  font-family: "Poppins";
+  color: var(--color-c3);
+}
+
+.container-seguros-card {
+  display: grid;
+  gap: 2rem;
+  align-items: center;
+  grid-template-columns: repeat(2, 1fr);
+}
+
+@media (max-width: 650px) {
+  .container-seguros-card {
+    grid-template-columns: 1fr;
+  }
+}
+
+.seguro-card {
+  padding: 2.5rem;
+  margin-top: 3rem;
+  border-radius: 8px;
+  box-shadow: 1px 1px 40px #202020;
+  background-color: var(--color-c12);
+}
+
+.preco-div p {
+  color: var(--color-w);
+  font-size: 1.675rem;
+  font-family: "Poppins";
+}
+
+.preco-div span {
+  font-family: "Poppins";
+  color: var(--color-c3);
+  text-align: right;
+  display: block;
+}
+
+.header-card-seguro {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.lista-beneficios {
+  margin-top: 2rem;
+}
+
+.lista-beneficios li {
+  color: var(--color-w);
+  margin-top: 1.5rem;
+  position: relative;
+}
+
+.lista-beneficios li::before {
+  position: absolute;
+  left: -20px;
+  content: url("../img/icones/lista.svg");
+}
+
+.btn-seguro-secundario {
+  background-image: linear-gradient(#606060, #474747);
+  padding: 0.6rem 1.5rem;
+  font-family: "Poppins";
+  border-radius: 4px;
+  margin-top: 3rem;
+  color: #f7f7f7;
+  display: inline-block;
+}
+
+.header-card-seguro .ouro {
+  color: var(--color-p1);
+}
+
+.seguro-card .btn-primario {
+  margin-top: 3rem;
+}
