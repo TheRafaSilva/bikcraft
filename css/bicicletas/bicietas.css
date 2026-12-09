@@ -1,0 +1,117 @@
+.conteudo-escolha h2 {
+  text-transform: uppercase;
+  color: var(--color-c5);
+}
+
+.conteudo-escolha h1 {
+  color: var(--color-w);
+}
+
+.bg-dark-main {
+  padding: 3rem 0;
+  background-color: var(--color-c11);
+}
+
+.card-escolha-item {
+  display: grid;
+  margin-bottom: 6rem;
+  gap: 3rem;
+  grid-template-columns: 1fr 1fr;
+}
+
+.atributos-escolha ul {
+  color: var(--color-c8);
+  margin-top: 2rem;
+}
+
+.atributos-escolha ul li {
+  margin-bottom: 0.875rem;
+}
+
+.conteudo-opcao-escolha h3 {
+  margin-bottom: 1rem;
+}
+
+.conteudo-opcao-escolha p {
+  color: var(--color-c8);
+}
+
+.atributos-escolha {
+  display: grid;
+  align-items: end;
+  grid-template-columns: auto 1fr;
+}
+
+.btn-escolha {
+  place-self: end;
+}
+
+.lista-atributos-escolha li {
+  position: relative;
+}
+
+.lista-atributos-escolha {
+  padding-left: 2.5rem;
+}
+
+.lista-atributos-escolha li::before {
+  width: 3px;
+  left: -40px;
+  height: 3px;
+  display: block;
+  position: relative;
+}
+
+.eletrica-before::before {
+  content: url("../../img/icones/eletrica.svg");
+}
+.fibra-before::before {
+  content: url("../../img/icones/carbono.svg");
+}
+.velocidade-before::before {
+  content: url("../../img/icones/velocidade.svg");
+}
+.rastreador-before::before {
+  content: url("../../img/icones/rastreador.svg");
+}
+
+.imagem-bikcraft-escolha {
+  display: grid;
+}
+
+.preco-bikcraft-escolha {
+  background-color: var(--color-c12);
+  color: var(--color-w);
+  font-family: "Roboto";
+  padding: 0.5rem 1rem;
+  place-self: start end;
+  border-radius: 7px;
+  margin: 0.5rem 1rem 0 0;
+  position: absolute;
+}
+
+.shadow-detalhe {
+  padding: 1rem 0;
+  color: #f7f7f7;
+  background-image: linear-gradient(to left, var(--color-c11) 80%, #fff 80%);
+}
+
+.shadow-detalhe .conteudo-opcao-escolha p,
+.shadow-detalhe .conteudo-opcao-escolha .atributos-escolha li {
+  color: var(--color-c4);
+}
+
+@media (max-width: 940px) {
+  .card-escolha-item {
+    grid-template-columns: 1fr;
+  }
+  .shadow-detalhe {
+    color: var(--color-c12);
+    background-image: initial;
+  }
+
+  .shadow-detalhe .conteudo-opcao-escolha p,
+  .shadow-detalhe .conteudo-opcao-escolha .atributos-escolha li {
+    color: var(--color-c8);
+  }
+}
