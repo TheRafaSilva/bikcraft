@@ -1,5 +1,6 @@
 .bg-dark-seguros {
   background-color: var(--color-c10);
+  padding-bottom: 9rem;
 }
 
 .seguro-titulo {
@@ -22,6 +23,10 @@
 @media (max-width: 650px) {
   .container-seguros-card {
     grid-template-columns: 1fr;
+  }
+
+  .bg-dark-seguros {
+    padding-bottom: 3rem;
   }
 }
 
