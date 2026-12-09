@@ -1,0 +1,39 @@
+.contato-footer ul li {
+  color: var(--color-c4);
+  margin-bottom: 1rem;
+}
+
+.contato-footer ul {
+  margin-top: 2rem;
+}
+
+.container-dados-footer {
+  display: grid;
+  gap: 2rem;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.bg-dark-footer {
+  padding-top: 3rem;
+  background-color: var(--color-c12);
+}
+
+.contato-footer h3 {
+  color: var(--color-w);
+}
+
+.lista-redes-sociais {
+  padding-top: 2rem;
+  display: flex;
+  gap: 2rem;
+}
+
+.bg-dark-footer span {
+  color: var(--color-c4);
+}
+
+@media (max-width: 650px) {
+  .container-dados-footer {
+    grid-template-columns: 1fr;
+  }
+}
