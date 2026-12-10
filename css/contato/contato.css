@@ -1,5 +1,6 @@
 .container-contato-card {
   margin-top: 3rem;
+  box-shadow: 2px 2px 40px #c7c7c70c;
 }
 
 .dados-contato h3 {
@@ -122,4 +123,86 @@ form a {
   display: flex;
   align-items: center;
   gap: 1rem;
+}
+
+.card-loja-local h2 {
+  margin-top: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.card-loja-local h2::before {
+  content: "";
+  width: 16px;
+  height: 8px;
+  display: block;
+  background-color: var(--color-p1);
+}
+
+.card-loja-local {
+  margin-top: 5rem;
+}
+
+.endereco {
+  display: flex;
+  justify-content: space-around;
+  margin: 2rem 0;
+  padding-left: 2rem;
+}
+
+@media (max-width: 500px) {
+  .endereco {
+    flex-wrap: wrap;
+    gap: 2rem;
+    justify-content: start;
+  }
+}
+
+.endereco ul li {
+  margin-bottom: 1rem;
+}
+
+.endereco ul {
+  padding-left: 2rem;
+  border-left: 2px solid var(--color-c1);
+}
+
+.container-lojas-locais {
+  gap: 2rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  justify-content: center;
+}
+
+@media (max-width: 800px) {
+  .container-lojas-locais {
+    grid-template-columns: 1fr;
+  }
+}
+
+.card-loja-local {
+  box-shadow: 2px 2px 20px #f7f7f7;
+}
+
+.card {
+  padding: 1.5rem;
+}
+
+.funcionamento p {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.funcionamento p::before {
+  content: url("../../img/icones/horario.svg");
+}
+
+.contato {
+  box-shadow: inset 0 -240px 0 #f7f7f7;
+}
+
+.lojas-locais {
+  padding-bottom: 6rem;
 }
