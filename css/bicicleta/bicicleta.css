@@ -132,3 +132,12 @@
 .card-ficha ul li:nth-child(even) {
   text-align: right;
 }
+
+.compra-escolha {
+  justify-content: center;
+  grid-template-columns: 1fr 1fr;
+}
+
+.escolha-a-sua-pagina-venda {
+  margin-top: 3rem;
+}
