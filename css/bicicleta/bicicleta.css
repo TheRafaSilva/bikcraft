@@ -1,0 +1,134 @@
+.bg-dark-bicicleta {
+  background-color: var(--color-c11);
+}
+
+.conteudo-bibicleta-info {
+  display: grid;
+  gap: 3rem;
+  grid-template-columns: 1fr 1fr;
+}
+
+@media (max-width: 700px) {
+  .conteudo-bibicleta-info {
+    grid-template-columns: 1fr;
+  }
+}
+
+.grid-bicicleta {
+  display: grid;
+  margin-top: 1rem;
+  gap: 1rem;
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.titulo-bicicleta-sobre {
+  margin-bottom: 3rem;
+  margin-top: 4rem;
+}
+
+.titulo-bicicleta-sobre h3 {
+  color: var(--color-c5);
+}
+
+.titulo-bicicleta-sobre h1 {
+  color: var(--color-w);
+}
+
+.conteudo p {
+  color: var(--color-c4);
+  margin-bottom: 2rem;
+}
+
+.conteudo a {
+  margin-bottom: 2rem;
+}
+
+.container-info-card {
+  margin-top: 1rem;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  border-radius: 8px;
+  background-color: var(--color-c12);
+  padding: 1.2rem;
+}
+
+@media (max-width: 400px) {
+  .container-info-card {
+    grid-template-columns: 1fr;
+    gap: 0px;
+  }
+}
+
+.informacoes-card h3 {
+  color: var(--color-w);
+}
+
+.informacoes-card p {
+  margin-top: 0.875rem;
+  color: var(--color-c4);
+  margin-bottom: 0.5rem;
+}
+
+.informacoes-card h3::before {
+  display: block;
+  width: 10px;
+  height: 10px;
+  margin-bottom: 2rem;
+}
+
+.eletrico-info-before::before {
+  content: url("../../img/icones/eletrica.svg");
+}
+
+.velocidade-info-before::before {
+  content: url("../../img/icones/velocidade.svg");
+}
+
+.rastreador-info-before::before {
+  content: url("../../img/icones/rastreador.svg");
+}
+
+.fibra-info-before::before {
+  content: url("../../img/icones/carbono.svg");
+}
+
+.informacoes-container h3,
+.ficha-tecnica h3 {
+  color: var(--color-c4);
+  margin-top: 2rem;
+  text-transform: uppercase;
+  font-family: "Poppins";
+  font-size: 1rem;
+}
+
+.card-ficha {
+  background-color: var(--color-c12);
+  color: var(--color-c4);
+  padding: 2rem;
+  font-family: "Roboto";
+  border-radius: 8px;
+  margin-top: 1rem;
+}
+
+.card-ficha ul {
+  display: grid;
+  justify-content: space-between;
+  grid-template-columns: 2fr auto;
+}
+
+.card-ficha ul li {
+  margin-bottom: 1rem;
+  padding-bottom: 0.6rem;
+  width: 100%;
+  border-bottom: 2px solid var(--color-c11);
+}
+
+.card-ficha ul li:last-child,
+.card-ficha ul li:nth-child(11) {
+  border-bottom: none;
+}
+
+.card-ficha ul li:nth-child(even) {
+  text-align: right;
+}
