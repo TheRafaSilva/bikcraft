@@ -141,3 +141,60 @@
 .escolha-a-sua-pagina-venda {
   margin-top: 3rem;
 }
+
+.secao-apresentacao-seguro {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 3rem;
+}
+
+@media (max-width: 850px) {
+  .secao-apresentacao-seguro {
+    grid-template-columns: 1fr;
+  }
+
+  .secao-apresentacao-seguro img {
+    height: 30vh;
+    object-fit: cover;
+    width: 100vw;
+    object-position: center top;
+  }
+}
+
+.conteudo-apresentacao-seguro {
+  padding-top: 3rem;
+}
+
+.conteudo-apresentacao-seguro h3,
+.conteudo-apresentacao-seguro p {
+  margin-bottom: 1.6rem;
+}
+
+.box-shadow-seguro-detalhe {
+  background-color: var(--color-c12);
+  box-shadow: inset 0 80px 0px #fff;
+}
+
+@media (max-width: 600px) {
+  .secao-apresentacao-seguro img {
+    display: none;
+  }
+
+  .conteudo-apresentacao-seguro h3 {
+    font-size: 2rem;
+  }
+
+  .box-shadow-seguro-detalhe {
+    box-shadow: initial;
+  }
+
+  .conteudo-apresentacao-seguro {
+    padding-top: 1rem;
+  }
+}
+
+@media (max-width: 400px) {
+  .conteudo-apresentacao-seguro p {
+    font-size: 1.265rem;
+  }
+}
