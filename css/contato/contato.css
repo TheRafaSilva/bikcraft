@@ -1,0 +1,125 @@
+.container-contato-card {
+  margin-top: 3rem;
+}
+
+.dados-contato h3 {
+  margin-bottom: 2rem;
+}
+
+.dados-contato ul {
+  margin-bottom: 2.5rem;
+  color: var(--color-c4);
+}
+
+.dados-contato ul li {
+  margin-bottom: 1rem;
+  font-size: 1rem;
+}
+
+.redes-sociais-contato {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+input,
+textarea {
+  border: none;
+  padding: 1rem 1.2rem;
+  display: block;
+  border: 1px solid var(--color-c2);
+  background-color: var(--color-c1);
+}
+
+form div label {
+  font-size: 1.125rem;
+  font-family: "Roboto";
+  display: inline-block;
+  margin-bottom: 1rem;
+}
+
+.container-contato-card {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+}
+
+@media (max-width: 650px) {
+  .container-contato-card {
+    grid-template-columns: 1fr;
+  }
+}
+
+form {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  padding: 2rem;
+  background-color: #fff;
+  gap: 1.2rem;
+}
+
+@media (max-width: 450px) {
+  form {
+    grid-template-columns: 1fr;
+  }
+
+  form a {
+    grid-column: 1 /-1;
+    display: block;
+  }
+}
+
+form div {
+  place-content: start;
+  height: fit-content;
+}
+
+.colum-end {
+  grid-column: 1/ -1;
+}
+
+input {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+textarea {
+  box-sizing: border-box;
+  width: 100%;
+  resize: none;
+}
+
+form a {
+  margin-top: 1rem;
+  place-self: start;
+}
+
+.dados-contato {
+  padding: 2rem;
+  background-color: var(--color-c12);
+}
+
+.before-ul-contato {
+  font-family: "Roboto", Arial, Helvetica, sans-serif;
+}
+
+.before-ul-endereco li:not(:first-child),
+.before-ul-contato li:not(:first-child) {
+  padding-left: 2.2rem;
+}
+
+.before-ul-endereco li:first-child:before {
+  content: url("../../img/icones/local.svg");
+}
+.before-ul-contato li:first-child:before {
+  content: url("../../img/icones/email.svg");
+}
+.before-ul-telefone li:first-child:before {
+  content: url("../../img/icones/telefone.svg");
+}
+.before-ul-endereco li:first-child,
+.before-ul-contato li:first-child,
+.before-ul-telefone li {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
