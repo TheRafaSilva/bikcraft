@@ -1,0 +1,156 @@
+.container-card-opcao {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 3rem;
+}
+
+.container-card-opcao div {
+  background-color: #f7f7f7;
+  padding: 0.5rem 1.265rem;
+  width: 100%;
+  text-align: center;
+  float: 1;
+  border-radius: 8px;
+}
+
+.container-card-opcao div:first-child h2:first-child {
+  color: var(--color-c8);
+}
+
+.header-opcao div {
+  background-color: var(--color-c8);
+}
+.header-opcao .ativo-header-opcao {
+  background-color: var(--color-w);
+}
+
+.titulo-secao-orcamento {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.titulo-secao-orcamento::before {
+  content: "";
+  width: 5px;
+  height: 8px;
+  display: block;
+  background-color: var(--color-p1);
+}
+
+.opcao-bikcraft {
+  display: block;
+}
+
+.opcao-bikcraft div {
+  text-align: left;
+  width: auto;
+  padding-left: 0px;
+}
+
+.card-opcao:nth-child(2) {
+  margin: 2rem 0;
+}
+
+.conteudo-opcao-bikcraft h3 {
+  margin-top: 0px;
+  margin-bottom: 0rem;
+}
+
+.ativo-opcao {
+  background-color: #f7f7f7 !important;
+}
+
+.header-card-opcao-bikcraft {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.conteudo-opcao-bikcraft {
+  padding: 0.5rem 0 0.5rem 2rem !important;
+}
+
+.dados-opcao-bikecraft-orcamento {
+  display: grid;
+  margin-top: 2rem;
+  padding: 0px !important;
+  justify-content: space-between;
+  grid-template-columns: 200px 200px;
+}
+
+@media (max-width: 460px) {
+  .dados-opcao-bikecraft-orcamento {
+    grid-template-columns: 1fr;
+  }
+
+  .titulo-orcamento {
+    font-size: 2rem;
+  }
+
+  .sub-titulo-orcamento {
+    font-size: 1rem;
+  }
+}
+
+.dados-opcao-bikecraft-orcamento ul li {
+  color: var(--color-c8);
+}
+
+.dados-opcao-bikecraft-orcamento ul li {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.dados-opcao-bikecraft-orcamento ul li::before {
+  content: "";
+  width: 25px;
+  height: 25px;
+  flex-shrink: 0;
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  display: block;
+}
+
+.eletrico-opcao::before {
+  background-image: url("../../img/icones/eletrica.svg");
+}
+
+.carbono-opcao::before {
+  background-image: url("../../img/icones/carbono.svg");
+}
+
+.velocidade-opcao::before {
+  background-image: url("../../img/icones/velocidade.svg");
+}
+
+.rastreador-opcao::before {
+  background-image: url("../../img/icones/rastreador.svg");
+}
+
+.conteudo-opcao-bikcraft h2 {
+  color: var(--color-c11) !important;
+}
+
+.formulario-orcamento {
+  place-content: start;
+}
+
+.titulo-conteudo-orcamento h3 {
+  color: var(--color-c8);
+  text-transform: uppercase;
+}
+
+.titulo-conteudo-orcamento {
+  grid-column: 1/ -1;
+}
+
+.titulo-dados-entrega {
+  margin-top: 4rem !important;
+  margin-bottom: 1rem;
+}

@@ -44,7 +44,7 @@ form div label {
   grid-template-columns: 1fr 2fr;
 }
 
-@media (max-width: 650px) {
+@media (max-width: 820px) {
   .container-contato-card {
     grid-template-columns: 1fr;
   }
